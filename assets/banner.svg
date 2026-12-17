@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
 <title id="title">Elias Ribeiro dos Reis — Analista de Sistemas e Full Stack Developer</title>
 <desc id="desc">Perfil profissional de Elias Ribeiro dos Reis: Analista de Sistemas, Full Stack Developer, Arquitetura de Software, DevOps e Cibersegurança.</desc>
-<rect width="1200" height="280" rx="18" fill="#0d1515"/>
-<path d="M0 0H12V280H0Z" fill="#00d9e8"/>
+<rect width="1200" height="280" rx="18" fill="#0D1515"/>
+<path d="M0 0H12V280H0Z" fill="#00F2FF"/>
 <g stroke="#254044" fill="none" stroke-width="2">
   <path d="M870 0v67h100v76h230M940 0v37h110v58h150M820 280v-62h150v-48h230M1040 280v-55h160"/>
-  <circle cx="970" cy="143" r="5" fill="#00d9e8"/>
-  <circle cx="970" cy="170" r="5" fill="#00d9e8"/>
+  <circle cx="970" cy="143" r="5" fill="#00F2FF"/>
+  <circle cx="970" cy="170" r="5" fill="#00F2FF"/>
 </g>
 <g font-family="Arial, Helvetica, sans-serif">
-  <text x="56" y="55" fill="#79e3e7" font-size="20" letter-spacing="4">PERFIL PROFISSIONAL DE ENGENHARIA</text>
-  <text x="56" y="124" fill="#f4f8f8" font-size="48" font-weight="700">Elias Ribeiro dos Reis</text>
-  <text x="58" y="173" fill="#d0e4e5" font-size="26">Analista de Sistemas | Full Stack Developer</text>
-  <path d="M58 198H780" stroke="#36575b"/>
-  <text x="58" y="237" fill="#79e3e7" font-size="21">Arquitetura de Software  •  DevOps  •  Cibersegurança</text>
+  <text x="56" y="55" fill="#79E3E7" font-size="20" letter-spacing="4">PERFIL PROFISSIONAL DE ENGENHARIA</text>
+  <text x="56" y="124" fill="#F4F8F8" font-size="48" font-weight="700">Elias Ribeiro dos Reis</text>
+  <text x="58" y="173" fill="#D0E4E5" font-size="26">Analista de Sistemas | Full Stack Developer</text>
+  <path d="M58 198H780" stroke="#36575B"/>
+  <text x="58" y="237" fill="#79E3E7" font-size="21">Arquitetura de Software  •  DevOps  •  Cibersegurança</text>
 </g>
 </svg>

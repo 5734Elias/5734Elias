@@ -1,89 +1,95 @@
-![Elias Ribeiro dos Reis — Analista de Sistemas | Full Stack Developer](assets/banner.svg)
+<p align="right">
+  <strong>Português</strong> | <a href="README.en.md">English</a>
+</p>
+
+<a href="https://frontend-three-khaki-46.vercel.app/" title="Abrir Portfólio Oficial de Elias Ribeiro dos Reis">
+  <img src="assets/banner.svg" alt="Elias Ribeiro dos Reis — Analista de Sistemas | Full Stack Developer | Arquitetura de Software, DevOps e Cibersegurança" width="100%" />
+</a>
 
 <p align="left">
-  <a href="https://frontend-three-khaki-46.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio%20Oficial-0d1515?style=flat-square&logo=vercel&logoColor=00d9e8" alt="Portfólio Oficial" /></a>
-  <a href="https://www.linkedin.com/in/elias-ribeiro-dos-reis-3b289a43"><img src="https://img.shields.io/badge/LinkedIn-0d1515?style=flat-square&logo=linkedin&logoColor=00d9e8" alt="LinkedIn" /></a>
-  <a href="https://github.com/5734Elias"><img src="https://img.shields.io/badge/GitHub-0d1515?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" /></a>
+  <a href="https://frontend-three-khaki-46.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio%20Oficial-0D1515?style=flat-square&logo=vercel&logoColor=00F2FF" alt="Portfólio Oficial" /></a>
+  <a href="https://www.linkedin.com/in/elias-ribeiro-dos-reis-3b289a43"><img src="https://img.shields.io/badge/LinkedIn-0D1515?style=flat-square&logo=linkedin&logoColor=00F2FF" alt="LinkedIn" /></a>
+  <a href="https://github.com/5734Elias"><img src="https://img.shields.io/badge/GitHub-0D1515?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
 </p>
 
 ## Sobre mim
 
 Sou **Elias Ribeiro dos Reis**, **Analista de Sistemas** e **Full Stack Developer**, baseado em **São Paulo, Brasil**.
 
-Atuo no desenvolvimento, integração e sustentação de sistemas corporativos na **FapUnifesp**, com trajetória construída da operação de infraestrutura ao desenvolvimento ponta a ponta. Trabalho conectando backend, frontend, dados, automação, segurança e qualidade para entregar soluções confiáveis e sustentáveis em produção.
+Atuo no desenvolvimento, integração e sustentação de sistemas na **FapUnifesp**, com trajetória construída da operação de infraestrutura ao desenvolvimento de aplicações web e APIs. Meu foco está em entregar software sustentável, seguro, bem estruturado e de fácil manutenção.
 
 ---
 
-## Áreas de atuação
+## Áreas de atuação e engenharia
 
-- **Desenvolvimento Full Stack & APIs:** criação e evolução de aplicações web e APIs REST em Java (Spring Boot), React, TypeScript, JavaScript e Python.
-- **Arquitetura de Software:** organização em camadas, separação de responsabilidades, modelagem relacional, documentação OpenAPI/Swagger e integração entre sistemas legados e modernos.
-- **DevOps & Infraestrutura:** versionamento com Git, containerização com Docker, automação de fluxos, publicação contínua (Vercel e GitHub Actions) e sustentação em ambiente Linux.
-- **Cibersegurança:** segurança aplicada ao ciclo de desenvolvimento (AppSec), autenticação e controle de acesso (JWT, Spring Security), princípios OWASP, proteção de dados (LGPD) e fundamentos de defesa de perímetro (Fortinet).
-- **UI/UX & Quality Assurance:** interfaces responsivas e acessíveis, validação de entradas, tratamento global de erros, linting e revisão contínua de qualidade.
-- **Inteligência Artificial Aplicada à Engenharia de Software:** uso estruturado de agentes de IA, engenharia de prompts e fluxos com RAG (Microsoft AI Foundry, Google Antigravity, Claude Code e Codex) para acelerar análise, documentação, testes e entregas com controle humano.
+- **Desenvolvimento Full Stack & Arquitetura:** construção de aplicações web em React, Next.js e TypeScript e APIs REST em Java com Spring Boot, aplicando arquitetura em camadas, validação de dados, documentação OpenAPI/Swagger e integração com bancos relacionais.
+- **Qualidade de Software (QA) & UI/UX:** interfaces responsivas e acessíveis, revisão de contraste, linting padronizado (`ESLint`, `Oxlint`, `Prettier`) e testes automatizados (`Playwright`, `Axe`, `Vitest`, `Spring Boot Test`).
+- **Segurança de Aplicações (AppSec):** autenticação e autorização com `Spring Security` e `JWT`, validação de entradas (`Zod`, `Bean Validation`), fundamentos OWASP, proteção de dados (LGPD) e defesa de perímetro (Fortinet).
+- **Automação, DevOps & IA Aplicada:** automação de rotinas operacionais com Python, containerização com Docker, pipelines de integração contínua (`GitHub Actions`, `Vercel`) e uso responsável de engenharia assistida por IA no fluxo de desenvolvimento.
 
 ---
 
 ## Projetos públicos em destaque
 
-| Projeto | Stack principal | Descrição |
-| :--- | :--- | :--- |
-| [**Portfólio Profissional**](https://github.com/5734Elias/Curr-culo-v.2.0) | Next.js, React, JavaScript, Vercel | Aplicação oficial do meu currículo e portfólio ([acessar online](https://frontend-three-khaki-46.vercel.app/)), com estudos de caso, formação auditada e foco em acessibilidade. |
-| [**Sistema de Finanças Pessoais**](https://github.com/5734Elias/SISTEMA_DE_FINAN-AS_PESSOAIS) | React, Vite, JavaScript | Aplicação web para organização e acompanhamento financeiro pessoal, estruturada com padrões de lint e design documentado. |
-| [**Loja de Doces Delícias**](https://github.com/5734Elias/Loja-de-doces-delicias) | React, Vite, JavaScript, Vercel | Catálogo web responsivo para confeitaria com [demonstração publicada](https://loja-de-doces-delicias.vercel.app) e documentação de interface. |
-| [**Web Tatuagem**](https://github.com/5734Elias/Web_Tatoagem) | React, Vite, JavaScript | Site institucional e vitrine de trabalhos para estúdio, com estrutura moderna de componentes e estilização responsiva. |
-| [**CRUD Spring Boot**](https://github.com/5734Elias/CRUD_springboot) | Java, Spring Boot | Implementação prática de operações CRUD em backend Java com Spring Boot para consolidação de APIs REST. |
-| [**Automação Outlook com Python**](https://github.com/5734Elias/automacao-outlook-python-main) | Python | Script de automação de rotinas operacionais integradas ao Outlook voltado à redução de tarefas manuais repetitivas. |
+| # | Projeto | Stack comprovada | Descrição |
+| :---: | :--- | :--- | :--- |
+| 1 | [**Portfólio Profissional**](https://github.com/5734Elias/Curr-culo-v.2.0) | Next.js, React, TypeScript, Prisma, Tailwind CSS, Playwright, Axe | Aplicação oficial do meu portfólio ([acessar online](https://frontend-three-khaki-46.vercel.app/)) com CMS administrativo, autenticação (`jose`), validação (`zod`), acessibilidade e CI via GitHub Actions. |
+| 2 | [**Sistema de Finanças Pessoais**](https://github.com/5734Elias/SISTEMA_DE_FINAN-AS_PESSOAIS) | React, Vite, JavaScript, Sass, Vitest | Aplicação web para organização e acompanhamento de finanças pessoais, com testes unitários (`Vitest` + `Testing Library`) e design documentado. |
+| 3 | [**Automação Outlook com Python**](https://github.com/5734Elias/automacao-outlook-python-main) | Python | Automação de rotinas operacionais integradas ao Microsoft Outlook voltada à redução de tarefas manuais repetitivas. |
+| 4 | [**CRUD Spring Boot**](https://github.com/5734Elias/CRUD_springboot) | Java, Spring Boot, Spring Security, Spring Data JPA, JWT, Docker | Projeto backend com autenticação JWT, controle de acesso, validação, documentação OpenAPI/Swagger, testes e `Dockerfile`. |
+| 5 | [**Loja de Doces Delícias**](https://github.com/5734Elias/Loja-de-doces-delicias) | React, Vite, JavaScript, Tailwind CSS, Framer Motion | Aplicação web responsiva para apresentação de produtos de confeitaria com [demonstração publicada](https://loja-de-doces-delicias.vercel.app). |
+| 6 | [**Web Tatuagem**](https://github.com/5734Elias/Web_Tatoagem) | React, Vite, JavaScript, Tailwind CSS, React Router | Website responsivo para apresentação de serviços e portfólio de estúdio de tatuagem. |
 
 ---
 
 ## Tecnologias e ferramentas
 
-### Competências demonstradas em projetos
-- **Backend & Automação:** Java, Spring Boot, Spring Data JPA, Spring Security, APIs REST, JWT, Python
-- **Frontend:** React, Next.js, Vite, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, Sass
-- **Banco de Dados:** SQL Server, MySQL, PostgreSQL, modelagem relacional e SQL
+A classificação detalhada e as evidências de cada item estão documentadas em [docs/COMPETENCY-EVIDENCE.md](docs/COMPETENCY-EVIDENCE.md).
 
-### Conhecimentos em desenvolvimento
-- **Cloud & Contêineres:** AWS, Microsoft Azure, Docker, CI/CD com GitHub Actions
-- **Cibersegurança & Conformidade:** OWASP, Fortinet (FortiGate 7.4), análise de vulnerabilidades e LGPD
-- **IA Generativa & Ecossistemas Complementares:** Agentes de IA, RAG, Microsoft AI Foundry, Google Antigravity, IoT/MQTT
+### Demonstradas em projetos públicos e prática profissional
+- **Frontend:** React, Next.js, TypeScript, JavaScript (ES6+), Vite, HTML5, CSS3, Tailwind CSS, Sass/SCSS
+- **Backend & Automação:** Java, Spring Boot, Spring Security, Spring Data JPA, APIs REST, JWT, OpenAPI/Swagger, Python, Prisma, Zod
+- **Banco de Dados & Infraestrutura (experiência profissional declarada):** SQL Server, MySQL, PostgreSQL, Linux
 
 ### Ferramentas utilizadas no fluxo de trabalho
-- **Versionamento & Entrega:** Git, GitHub, Vercel, Swagger / OpenAPI
-- **Qualidade & Ambiente:** ESLint, Oxlint, Prettier, Linux, VS Code
+- **Versionamento, CI/CD & Containers:** Git, GitHub, GitHub Actions, Docker, Vercel
+- **Qualidade & Testes:** Playwright, Axe, Vitest, Testing Library, ESLint, Oxlint, Prettier
 - **Engenharia Assistida por IA:** Google Antigravity, Claude Code, Codex, Gemini
+
+### Conhecimentos em desenvolvimento
+- **Cloud & Segurança:** AWS, Microsoft Azure, OWASP, práticas de AppSec e conformidade LGPD
+- **IA Generativa & Integrações:** Agentes de IA, RAG, Microsoft AI Foundry e integração IoT/MQTT (estudos e projetos conceituais no portfólio)
 
 ---
 
-## Formação e certificações verificáveis
+## Formação, certificações e treinamentos
 
-Todas as qualificações abaixo possuem comprovação auditada no [portfólio profissional oficial](https://frontend-three-khaki-46.vercel.app/formacao) (**76 certificações** e **3.090,5 horas** comprovadas):
+Minha formação, cursos, certificações e respectivos comprovantes estão detalhados no [portfólio profissional](https://frontend-three-khaki-46.vercel.app/formacao) *(referência: dezembro/2026)*.
 
-- **Técnico em Desenvolvimento de Sistemas** — SENAI Suíço-Brasileiro Paulo Ernesto Tolle (1.200h, concluído em 2023)
-- **Fortinet FCA: FortiGate 7.4 Operator** & **Fortinet FCF** (*Introduction to Threat Landscape 2.0* e *Getting Started in Cybersecurity 2.0*) — Fortinet Training Institute / SENAI
-- **Cibersegurança com Soluções Fortinet** — SENAI / Fortinet (60h)
-- **Criação de Agentes de IA com Microsoft AI Foundry** — SENAI / Microsoft (40h)
-- **Desenvolvimento de Aplicações com IA Generativa utilizando Google Antigravity** — SENAI / Google Cloud (40h)
-- **Programação Java** (120h), **Banco de Dados para Data Science** (120h), **Programação em Python para Data Science** (60h) e **Desenvolvimento em JavaScript** (60h) — SENAI
+- **Formação técnica:** Técnico em Desenvolvimento de Sistemas — SENAI Suíço-Brasileiro Paulo Ernesto Tolle (1.200h, concluído em 2023).
+- **Certificações de fabricante:** Fortinet FCA (*FortiGate 7.4 Operator*) e Fortinet FCF (*Introduction to Threat Landscape 2.0* e *Getting Started in Cybersecurity 2.0*).
+- **Cursos e treinamentos especializados:** Cibersegurança com Soluções Fortinet (SENAI/Fortinet, 60h), Criação de Agentes de IA com Microsoft AI Foundry (SENAI/Microsoft, 40h), Desenvolvimento de Aplicações com IA Generativa utilizando Google Antigravity (SENAI/Google Cloud, 40h), Programação Java (SENAI, 120h), Banco de Dados para Data Science (SENAI, 120h), Python para Data Science (SENAI, 60h) e Desenvolvimento em JavaScript (SENAI, 60h).
 
 ---
 
 ## Atividade no GitHub
 
-O histórico oficial de contribuições, commits e repositórios está disponível diretamente nos recursos nativos do [perfil no GitHub](https://github.com/5734Elias).
+O histórico oficial de contribuições, commits e repositórios está disponível nos recursos nativos do [perfil no GitHub](https://github.com/5734Elias). A atividade pública não representa a totalidade da experiência profissional em sistemas privados.
 
 <p align="left">
-  <a href="https://github.com/5734Elias"><img src="https://github-readme-stats.vercel.app/api?username=5734Elias&show_icons=true&hide_border=true&theme=transparent&title_color=00b8c7&icon_color=00b8c7&text_color=6e7781&locale=pt-br" alt="Estatísticas públicas do GitHub de 5734Elias" /></a>
-  <a href="https://github.com/5734Elias?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=5734Elias&layout=compact&hide_border=true&theme=transparent&title_color=00b8c7&text_color=6e7781&locale=pt-br" alt="Linguagens dos repositórios públicos de 5734Elias" /></a>
+  <a href="https://github.com/5734Elias"><img src="https://github-readme-stats.vercel.app/api?username=5734Elias&show_icons=true&hide_border=true&theme=transparent&title_color=00B8C7&icon_color=00B8C7&text_color=6E7781&locale=pt-br" alt="Estatísticas públicas do GitHub de 5734Elias" /></a>
+  <a href="https://github.com/5734Elias?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=5734Elias&layout=compact&hide_border=true&theme=transparent&title_color=00B8C7&text_color=6E7781&locale=pt-br" alt="Linguagens dos repositórios públicos de 5734Elias" /></a>
 </p>
 
-<sub>Nota: os cards acima utilizam serviço externo e refletem apenas a composição dos repositórios públicos. Em caso de indisponibilidade temporária, consulte o gráfico nativo de contribuições abaixo.</sub>
+<sub>Nota: os cards acima utilizam serviço externo com cache próprio e refletem apenas a composição dos repositórios públicos. Em caso de indisponibilidade ou defasagem de cache, consulte o gráfico nativo de contribuições abaixo.</sub>
 
 ---
 
-## Portfólio e contatos profissionais
+## Documentação e governança deste perfil
+
+- [Matriz de Evidências Profissionais](docs/COMPETENCY-EVIDENCE.md) · [Avaliação e Plano dos Projetos](docs/REPOSITORY-ASSESSMENT.md) · [Segurança e Privacidade](docs/SECURITY.md) · [Relatório de QA](docs/QA-REPORT.md) · [Changelog](docs/CHANGELOG.md)
+
+## Contatos profissionais
 
 - **Portfólio oficial:** [frontend-three-khaki-46.vercel.app](https://frontend-three-khaki-46.vercel.app/)
 - **LinkedIn:** [linkedin.com/in/elias-ribeiro-dos-reis-3b289a43](https://www.linkedin.com/in/elias-ribeiro-dos-reis-3b289a43)
