@@ -1,4 +1,4 @@
-# Política de Segurança e Privacidade do Perfil
+# Política de Segurança, Privacidade e Rollback do Perfil
 
 **Referência:** dezembro/2026
 
@@ -18,3 +18,12 @@
 ## 4. Segurança Operacional de Versionamento
 - Alterações seguem fluxo de branch isolada e Pull Request, sem `force push` na branch `main`.
 - Verificação TLS (`http.sslVerify`) nunca é desabilitada.
+
+## 5. Procedimento de Rollback (Distinção por Camada)
+Um rollback seguro no GitHub exige distinguir o que é versionado no Git do que é configuração da plataforma, sempre inspecionando o histórico atual antes de agir:
+
+1. **Reversão de Pull Request:** utilizar **Revert** na interface do PR ou `git revert -m 1 <merge_commit_sha>` em uma nova branch + PR, preservando o histórico sem `force push`.
+2. **Restauração pontual de arquivos:** quando apenas um arquivo precisa retornar a uma versão anterior sem desfazer commits posteriores, usar `git checkout <commit_sha> -- <caminho_do_arquivo>` em branch isolada.
+3. **Reversão de metadados de repositórios (`Description`, `Homepage`, `Topics`):** não são rastreados pelo Git; exigem restauração manual na aba *About* ou via GitHub CLI/API com base na tabela antes/depois registrada.
+4. **Restauração da ordem dos projetos fixados (Pins) e perfil (`Bio`, `Avatar`, `Social`):** configurações da conta GitHub fora do Git; devem ser restauradas manualmente em `https://github.com/5734Elias` e `https://github.com/settings/profile`.
+5. **Alterações posteriores ao commit original:** nunca prometer retorno exato ao estado anterior sem verificar commits e configurações aplicadas após o marco de referência.
