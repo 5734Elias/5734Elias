@@ -23,7 +23,7 @@ Atuo no desenvolvimento, integração e sustentação de sistemas na **FapUnifes
 ## Áreas de atuação e engenharia
 
 - **Desenvolvimento Full Stack & Arquitetura:** construção de aplicações web em React, Next.js e TypeScript e APIs REST em Java com Spring Boot, aplicando arquitetura em camadas, validação de dados, documentação OpenAPI/Swagger e integração com bancos relacionais.
-- **Qualidade de Software (QA) & UI/UX:** interfaces responsivas e acessíveis, revisão de contraste, linting padronizado (`ESLint`, `Oxlint`, `Prettier`) e testes automatizados (`Playwright`, `Axe` implementados em CI; `Vitest` e `Spring Boot Test` em expansão).
+- **Qualidade de Software (QA) & UI/UX:** interfaces responsivas e acessíveis, revisão de contraste, linting padronizado (`ESLint`, `Oxlint`, `Prettier`) e testes automatizados ativos em CI (`Playwright`, `Axe`, `Vitest` e `Spring Boot Test`).
 - **Segurança de Aplicações (AppSec):** autenticação e autorização com `Spring Security` e `JWT`, validação de entradas (`Zod`, `Bean Validation`), fundamentos OWASP, proteção de dados (LGPD) e defesa de perímetro (Fortinet).
 - **Automação, DevOps & IA Aplicada:** automação de rotinas operacionais com Python, containerização com Docker, pipelines de integração contínua (`GitHub Actions`, `Vercel`) e uso responsável de engenharia assistida por IA no fluxo de desenvolvimento.
 
@@ -34,9 +34,9 @@ Atuo no desenvolvimento, integração e sustentação de sistemas na **FapUnifes
 | # | Projeto | Stack comprovada | Descrição |
 | :---: | :--- | :--- | :--- |
 | 1 | [**Portfólio Profissional**](https://github.com/5734Elias/Curr-culo-v.2.0) | Next.js, React, TypeScript, Prisma, Tailwind CSS, Playwright, Axe | Aplicação oficial do meu portfólio ([acessar online](https://frontend-three-khaki-46.vercel.app/)) com CMS administrativo, autenticação (`jose`), validação (`zod`), acessibilidade e CI via GitHub Actions. |
-| 2 | [**Sistema de Finanças Pessoais**](https://github.com/5734Elias/SISTEMA_DE_FINAN-AS_PESSOAIS) | React, Vite, JavaScript, Sass | Aplicação web para organização e acompanhamento de finanças pessoais, com lint padronizado e design documentado (testes automatizados em implementação). |
+| 2 | [**Sistema de Finanças Pessoais**](https://github.com/5734Elias/SISTEMA_DE_FINAN-AS_PESSOAIS) | React, Vite, JavaScript, Sass, Vitest, Testing Library | Aplicação web demonstrativa para organização de finanças pessoais, com seleção explícita de perfis demonstrativos, migração segura por allowlist, 23 testes automatizados (Vitest), `Oxlint` e CI no GitHub Actions. |
 | 3 | [**Automação Outlook com Python**](https://github.com/5734Elias/automacao-outlook-python-main) | Python | Automação de rotinas operacionais integradas ao Microsoft Outlook voltada à redução de tarefas manuais repetitivas. |
-| 4 | [**CRUD Spring Boot**](https://github.com/5734Elias/CRUD_springboot) | Java, Spring Boot, Spring Security, Spring Data JPA, JWT, Docker | Projeto backend com autenticação JWT, controle de acesso, validação, documentação OpenAPI/Swagger e `Dockerfile` (testes automatizados em implementação). |
+| 4 | [**CRUD Spring Boot**](https://github.com/5734Elias/CRUD_springboot) | Java, Spring Boot, Spring Security, Spring Data JPA, JWT, Docker | Projeto backend com autenticação JWT via `APP_JWT_SECRET`, controle de acesso, validação, documentação OpenAPI/Swagger, `Dockerfile` e 8 testes automatizados em CI Maven. |
 | 5 | [**Loja de Doces Delícias**](https://github.com/5734Elias/Loja-de-doces-delicias) | React, Vite, JavaScript, Tailwind CSS, Framer Motion | Aplicação web responsiva para apresentação de produtos de confeitaria com [demonstração publicada](https://loja-de-doces-delicias.vercel.app). |
 | 6 | [**Web Tatuagem**](https://github.com/5734Elias/Web_Tatoagem) | React, Vite, JavaScript, Tailwind CSS, React Router | Website responsivo para apresentação de serviços e portfólio de estúdio de tatuagem. |
 
@@ -53,7 +53,7 @@ A classificação detalhada e as evidências de cada item estão documentadas em
 
 ### Ferramentas utilizadas no fluxo de trabalho
 - **Versionamento, CI/CD & Containers:** Git, GitHub, GitHub Actions, Docker, Vercel
-- **Qualidade & Testes:** Playwright, Axe, ESLint, Oxlint, Prettier
+- **Qualidade & Testes:** Playwright, Axe, Vitest, Testing Library, JUnit / Spring Boot Test, ESLint, Oxlint, Prettier
 - **Engenharia Assistida por IA:** Google Antigravity, Claude Code, Codex, Gemini
 
 ### Conhecimentos em desenvolvimento
