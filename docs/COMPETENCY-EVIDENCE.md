@@ -2,30 +2,28 @@
 
 **Referência:** dezembro/2026  
 **Escopo:** tecnologias e competências apresentadas no perfil público `5734Elias/5734Elias`.  
-**Nota de transparência:** a presença de uma dependência isolada não comprova implementação funcional nem nível avançado, assim como a ausência em repositórios públicos não invalida experiência profissional privada. Nenhuma informação interna ou confidencial é publicada neste documento.
+**Nota de transparência:** a presença de uma dependência isolada não comprova implementação funcional nem nível avançado, assim como a ausência em repositórios públicos não invalida experiência profissional privada. Este documento separa claramente o que já está **IMPLEMENTADO E PUBLICADO** na `main` do que está **EM MODERNIZAÇÃO** em Pull Requests abertos.
 
-| Competência | Evidência verificada (repositório, caminho e commit) | Origem | Classificação | Status |
+## 1. Implementado e Publicado (`main`)
+
+| Competência | Evidência verificada (repositório, caminho, commit e CI) | Origem | Classificação | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| React | `package.json` em `Curr-culo-v.2.0` (`eb44890e14e5`), `SISTEMA_DE_FINAN-AS_PESSOAIS` (`3f237342f57c`), `Loja-de-doces-delicias` (`73219bf4ba56`), `Web_Tatoagem` (`9ebdec94fb25`) | Código-fonte | Experiência prática demonstrada | Confirmado |
-| Next.js | `Currículo/frontend/next.config.ts` e `package.json` (`next@16.5.0`) em `Curr-culo-v.2.0` (`eb44890e14e5`) | Código-fonte | Experiência prática demonstrada | Confirmado |
-| TypeScript | `Currículo/frontend/tsconfig.json` (79 arquivos `.ts`/`.tsx`) em `Curr-culo-v.2.0` (`eb44890e14e5`) | Código-fonte | Experiência prática demonstrada | Confirmado |
-| JavaScript (ES6+) | `SISTEMA_DE_FINAN-AS_PESSOAIS` (`3f237342f57c`), `Loja-de-doces-delicias` (`73219bf4ba56`), `Web_Tatoagem` (`9ebdec94fb25`), curso SENAI (60h) | Código-fonte / Formação | Experiência prática demonstrada | Confirmado |
-| Vite | `vite.config.js` em 3 repositórios públicos | Código-fonte | Experiência prática demonstrada | Confirmado |
-| HTML5 / CSS3 | Projetos frontend públicos e curso técnico SENAI | Código-fonte / Formação | Experiência prática demonstrada | Confirmado |
-| Tailwind CSS | `Curr-culo-v.2.0` (`eb44890e14e5`), `Loja-de-doces-delicias` (`73219bf4ba56`), `Web_Tatoagem` (`9ebdec94fb25`) | Código-fonte | Experiência prática demonstrada | Confirmado |
-| Sass / SCSS | 21 arquivos `.scss` e `sass` em `SISTEMA_DE_FINAN-AS_PESSOAIS` (`3f237342f57c`) | Código-fonte | Experiência prática demonstrada | Confirmado |
-| Java & Spring Boot | 21 arquivos `.java` e `crud-springboot/pom.xml` (Java 17, Spring Boot 3.2.5) em `CRUD_springboot` (`d18bcb0934f0`); FapUnifesp | Código-fonte / Portfólio | Experiência prática demonstrada | Confirmado |
-| Spring Security & JWT | `SecurityConfig.java`, `JwtAuthenticationFilter.java` e `jjwt` em `CRUD_springboot` (`d18bcb0934f0`); `jose` em `Curr-culo-v.2.0` (`eb44890e14e5`) | Código-fonte / Portfólio | Experiência prática demonstrada | Confirmado *(hardening JWT planejado no Projeto 4)* |
-| Spring Data JPA & OpenAPI | `crud-springboot/pom.xml` (`spring-boot-starter-data-jpa`, `springdoc-openapi`) em `CRUD_springboot` (`d18bcb0934f0`) | Código-fonte / Portfólio | Experiência prática demonstrada | Confirmado |
-| Python | 3 scripts em `automacao-outlook-python-main` (`de8ef9010f73`), curso SENAI (60h), FapUnifesp | Código-fonte / Portfólio | Experiência prática demonstrada | Confirmado |
-| Prisma / Zod | `Currículo/frontend/prisma/schema.prisma`, `@prisma/client` e `zod` em `Curr-culo-v.2.0` (`eb44890e14e5`) | Código-fonte | Experiência prática demonstrada | Confirmado |
-| Playwright / Axe (E2E & WCAG) | `Currículo/frontend/e2e/portfolio.spec.ts` (5 cenários E2E + Axe) e `.github/workflows/ci.yml` em `Curr-culo-v.2.0` (`eb44890e14e5`) | Código-fonte / CI | Experiência prática demonstrada | Confirmado |
-| Vitest / Testing Library / Spring Boot Test | Dependências presentes em `SISTEMA_DE_FINAN-AS_PESSOAIS` (`3f237342f57c`) e `CRUD_springboot` (`d18bcb0934f0`), porém com **0 arquivos de teste implementados** até a auditoria | Código-fonte | Conhecimento em desenvolvimento / Planejado | Em evolução *(testes planejados nos Projetos 2 e 4)* |
-| Docker | `crud-springboot/Dockerfile` em `CRUD_springboot` (`d18bcb0934f0`) + FapUnifesp | Código-fonte / Portfólio | Ferramenta utilizada | Confirmado |
-| GitHub Actions | `.github/workflows/ci.yml` (lint, typecheck, audit, test, build, Playwright/Axe) em `Curr-culo-v.2.0` (`eb44890e14e5`) | Código-fonte / CI | Ferramenta utilizada | Confirmado |
-| Vercel | `vercel.json` em `Curr-culo-v.2.0` (`eb44890e14e5`), deploy do Portfólio e `Loja-de-doces-delicias` (`73219bf4ba56`) | Código-fonte / Deploy | Ferramenta utilizada | Confirmado |
-| SQL Server / MySQL / PostgreSQL | Experiência declarada na FapUnifesp + curso Banco de Dados (SENAI, 120h) | Portfólio / Formação | Experiência profissional declarada | Confirmado |
-| Linux | Experiência declarada na FapUnifesp | Portfólio | Experiência profissional declarada | Confirmado |
-| Fortinet (FCA 7.4 / FCF) | Certificações Fortinet Training Institute / SENAI | Portfólio | Certificação profissional | Confirmado |
-| AWS / Microsoft Azure / OWASP | Estudos e formações documentadas no portfólio | Portfólio | Conhecimento em desenvolvimento | Confirmado |
-| Microsoft AI Foundry / IA Generativa / RAG | Cursos SENAI/Microsoft (40h) e SENAI/Google Cloud (40h) + estudo de caso no portfólio | Portfólio / Formação | Conhecimento em desenvolvimento | Confirmado |
+| React | `Curr-culo-v.2.0` (`cac6935`), `SISTEMA_DE_FINAN-AS_PESSOAIS` (`08cd3b1`), `Loja-de-doces-delicias` (`73219bf`), `Web_Tatoagem` (`9ebdec9`) | Código-fonte | Experiência prática demonstrada | **Publicado** |
+| Next.js & TypeScript | `Currículo/frontend/next.config.ts` (`next@16.5.0`) e `tsconfig.json` em `Curr-culo-v.2.0` (`cac6935`) | Código-fonte | Experiência prática demonstrada | **Publicado** |
+| JavaScript (ES6+) & Sass | `SISTEMA_DE_FINAN-AS_PESSOAIS` (`08cd3b1`), `Loja-de-doces-delicias`, `Web_Tatoagem` | Código-fonte | Experiência prática demonstrada | **Publicado** |
+| Playwright & Axe (E2E / WCAG) | `Currículo/frontend/e2e/portfolio.spec.ts` e `.github/workflows/ci.yml` em `Curr-culo-v.2.0` ([CI pós-merge](https://github.com/5734Elias/Curr-culo-v.2.0/actions/runs/50307262493)) | Código-fonte / CI | Experiência prática demonstrada | **Publicado** |
+| Vitest & Testing Library | 5 suítes com **23 testes aprovados** em `SISTEMA_DE_FINAN-AS_PESSOAIS/src/__tests__/` (`08cd3b1`, [CI pós-merge](https://github.com/5734Elias/SISTEMA_DE_FINAN-AS_PESSOAIS/actions/runs/50307348634)) | Código-fonte / CI | Experiência prática demonstrada | **Publicado** |
+| Auditoria de Dependências (npm) | `npm audit --audit-level=high` e `npm audit --omit=dev --audit-level=high` com **0 vulnerabilidades** em `SISTEMA_DE_FINAN-AS_PESSOAIS/.github/workflows/ci.yml` (`08cd3b1`) | CI / AppSec | Prática aplicada em CI | **Publicado** |
+| Java & Spring Boot (Baseline) | 21 arquivos `.java` e `crud-springboot/pom.xml` em `CRUD_springboot` (`77b0f2b`) | Código-fonte | Experiência prática demonstrada | **Publicado** |
+| Spring Security & Hardening JWT | `JwtService.java` com `APP_JWT_SECRET` obrigatório (sem segredo fixo) e validação na inicialização em `CRUD_springboot` (`77b0f2b`, [CI](https://github.com/5734Elias/CRUD_springboot/actions/runs/50132513552)) | Código-fonte / AppSec | Experiência prática demonstrada | **Publicado** |
+| JUnit & Spring Boot Test | `JwtServiceTest.java` e `SecurityIntegrationTest.java` (**8 testes aprovados** na `main` em `CRUD_springboot`, `77b0f2b`) | Código-fonte / CI | Experiência prática demonstrada | **Publicado** |
+| GitHub Actions & Vercel | Workflows ativos em `Curr-culo-v.2.0`, `SISTEMA_DE_FINAN-AS_PESSOAIS` e `CRUD_springboot`; deploy automático Vercel em `Curr-culo-v.2.0` (`cac6935`) | CI/CD / Deploy | Ferramenta utilizada | **Publicado** |
+| Python | 3 scripts em `automacao-outlook-python-main` (`de8ef90`), curso SENAI (60h), FapUnifesp | Código-fonte / Portfólio | Experiência prática demonstrada | **Publicado** |
+| SQL Server / MySQL / PostgreSQL / Linux | Experiência declarada na FapUnifesp + curso Banco de Dados (SENAI, 120h) | Portfólio / Formação | Experiência profissional declarada | **Confirmado** |
+| Fortinet (FCA 7.4 / FCF) | Certificações Fortinet Training Institute / SENAI | Portfólio | Certificação profissional | **Confirmado** |
+
+## 2. Em Modernização (Pull Requests Abertos — Não Publicados na `main`)
+
+| Repositório / PR | Tecnologias e Evoluções em Andamento | Status |
+| :--- | :--- | :--- |
+| `CRUD_springboot` ([PR #2](https://github.com/5734Elias/CRUD_springboot/pull/2)) | Atualização para **Java 21 LTS**, **Spring Boot 4.2.1**, **SpringDoc 3.3.0**, **Spring Boot Actuator** restrito, **JaCoCo**, console H2 desabilitado por padrão e testes complementares de segurança | **Em revisão (PR aberto)** |
